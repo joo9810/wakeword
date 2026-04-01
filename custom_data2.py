@@ -19,39 +19,48 @@ _idx_to_label = {i: label for i, label in enumerate(LABELS)}
 # ================================
 # 경로 설정 (여기만 수정!)
 # ================================
-WAKEWORD_ROOT1  = '/home/isol/work/data/train/wakeword'
-WAKEWORD_ROOT2  = '/home/isol/work/data/train/wakeword_bg_noisy'
-WAKEWORD_ROOT3  = '/home/isol/work/data/train/wakeword_speech_noisy'
-WAKEWORD_ROOT4  = '/home/isol/work/data/train/wakeword_both_noisy'
-WAKEWORD_ROOT5  = '/home/isol/work/data/train/wakeword_vad_noisy'
+WAKEWORD_ROOT1  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_clean'
+WAKEWORD_ROOT2  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_bg_noisy'
+WAKEWORD_ROOT3  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_speech_noisy'
+WAKEWORD_ROOT4  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_both_noisy'
+WAKEWORD_ROOT5  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_vad_noisy'
 
-WAKEWORD_ROOT6  = '/home/isol/work/data/train/wakeword_bg_noisy_up'
-WAKEWORD_ROOT7  = '/home/isol/work/data/train/wakeword_speech_noisy_up'
-WAKEWORD_ROOT8  = '/home/isol/work/data/train/wakeword_both_noisy_up'
-WAKEWORD_ROOT9  = '/home/isol/work/data/train/wakeword_vad_noisy_up'
+WAKEWORD_ROOT6  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_bg_noisy_up'
+WAKEWORD_ROOT7  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_speech_noisy_up'
+WAKEWORD_ROOT8  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_both_noisy_up'
+WAKEWORD_ROOT9  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_vad_noisy_up'
 
+WAKEWORD_ROOT10  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_typecast'
+WAKEWORD_ROOT11  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_typecast_bg_noisy'
+WAKEWORD_ROOT12  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_typecast_speech_noisy'
 
-AI_HUB_ROOT1   = '/home/isol/work/data/train/AI_Hub/wav'   # 가람아, 검은콩 등
-AI_HUB_ROOT2   = '/home/isol/work/data/train/AI_Hub/wav_bg_noise'
-AI_HUB_ROOT3   = '/home/isol/work/data/train/AI_Hub/wav_speech_noise'
-AI_HUB_ROOT4   = '/home/isol/work/data/train/AI_Hub/wav_vad_noise'
-AI_HUB_ROOT5   = '/home/isol/work/data/train/AI_Hub/wav_both_noise'
+WAKEWORD_ROOT13  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_detection'
 
-NOISE_SPEECH_ROOT = '/home/isol/work/data/train/noise_speech_cut'
-NOISE_BOTH_ROOT = '/home/isol/work/data/train/noise_both_cut'
-HARD_NEGATIVE_ROOT = '/home/isol/work/data/train/hard_negative_speech'
+AI_HUB_ROOT1   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav'   # 가람아, 검은콩 등
+AI_HUB_ROOT2   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav_bg_noise'
+AI_HUB_ROOT3   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav_speech_noise'
+AI_HUB_ROOT4   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav_vad_noise'
+AI_HUB_ROOT5   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav_both_noise'
+AI_HUB_ROOT6   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/typecast'
 
+NOISE_SPEECH_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_speech_cut'
+NOISE_BOTH_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_both_cut'
+HARD_NEGATIVE_ROOT1 = '/home/isol/work/bc_resnet_re9ulus/data/train/hard_negative_speech'
+HARD_NEGATIVE_ROOT2 = '/home/isol/work/bc_resnet_re9ulus/data/train/hard_negative_speech_noisy_bg'
+HARD_NEGATIVE_ROOT3 = '/home/isol/work/bc_resnet_re9ulus/data/train/hard_negative_speech_noisy_speech'
 
-SILENCE_ROOT   = '/home/isol/work/data/train/noise_bg_cut'
-VAD_SILENCE_ROOT = '/home/isol/work/data/train/noise_vad_silence'
+SILENCE_ROOT   = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_bg_cut'
+VAD_SILENCE_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_vad_silence'
 
-UNKNOWN_SAMPLE_PER_FOLDER = 500  # 폴더당 최대 샘플 수
+UNKNOWN_SAMPLE_PER_FOLDER = 8000  # 폴더당 최대 샘플 수
 VAL_RATIO = 0.1
 SEED = 42
 
-wakeword_root_list = [WAKEWORD_ROOT1, WAKEWORD_ROOT2, WAKEWORD_ROOT3, WAKEWORD_ROOT4, WAKEWORD_ROOT5, WAKEWORD_ROOT6, WAKEWORD_ROOT7, WAKEWORD_ROOT8, WAKEWORD_ROOT9]
-aihub_root_list    = [AI_HUB_ROOT1, AI_HUB_ROOT2, AI_HUB_ROOT3, AI_HUB_ROOT4, AI_HUB_ROOT5]
-unknown_root_list  = [NOISE_SPEECH_ROOT, NOISE_BOTH_ROOT, HARD_NEGATIVE_ROOT]
+wakeword_root_list = [WAKEWORD_ROOT1, WAKEWORD_ROOT2, WAKEWORD_ROOT3, WAKEWORD_ROOT4, WAKEWORD_ROOT5,
+                      WAKEWORD_ROOT6, WAKEWORD_ROOT7, WAKEWORD_ROOT8, WAKEWORD_ROOT9, WAKEWORD_ROOT10,
+                      WAKEWORD_ROOT11, WAKEWORD_ROOT12, WAKEWORD_ROOT13]
+aihub_root_list    = [AI_HUB_ROOT1, AI_HUB_ROOT2, AI_HUB_ROOT3, AI_HUB_ROOT4, AI_HUB_ROOT5, AI_HUB_ROOT6]
+unknown_root_list  = [NOISE_SPEECH_ROOT, NOISE_BOTH_ROOT, HARD_NEGATIVE_ROOT1, HARD_NEGATIVE_ROOT2, HARD_NEGATIVE_ROOT3]
 silence_root_list  = [SILENCE_ROOT, VAD_SILENCE_ROOT]
 
 def label_to_idx(label):
@@ -85,7 +94,7 @@ def build_file_list(val_ratio=VAL_RATIO, seed=SEED):
         wakeword_files.extend(get_wavs(wakeword_root))
     print(f"wakeword: {len(wakeword_files)}개")
 
-    # 2. unknown (AI_Hub 각 폴더에서 최대 100개씩)
+    # 2. unknown (AI_Hub 각 폴더에서 최대 8000개씩)
     unknown_files = []
 
     for aihub_root in aihub_root_list:
