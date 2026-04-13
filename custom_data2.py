@@ -39,7 +39,12 @@ WAKEWORD_ROOT13  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_detect
 WAKEWORD_ROOT14  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_detection_mic_noisy'
 WAKEWORD_ROOT15  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_typecast_mic_noisy'
 WAKEWORD_ROOT16  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_mic_noisy'
-WAKEWORD_ROOT17  = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_bandicam'
+
+WAKEWORD_ROOT17 = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_robot'
+WAKEWORD_ROOT18 = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_robot2'
+
+WAKEWORD_ROOT19 = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_moving_noisy'
+WAKEWORD_ROOT20 = '/home/isol/work/bc_resnet_re9ulus/data/train/wakeword_detection_moving_noisy'
 # ================================================================================================
 AI_HUB_ROOT1   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav'   # 가람아, 검은콩 등
 AI_HUB_ROOT2   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/wav_bg_noise'
@@ -51,6 +56,7 @@ AI_HUB_ROOT6   = '/home/isol/work/bc_resnet_re9ulus/data/train/AI_Hub/typecast'
 NOISE_SPEECH_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_speech_cut'
 NOISE_BOTH_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_both_cut'
 NOISE_MIC_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_mic_record_cut'
+NOISE_MOVING_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_moving_cut'
 HARD_NEGATIVE_ROOT1 = '/home/isol/work/bc_resnet_re9ulus/data/train/hard_negative_speech'
 HARD_NEGATIVE_ROOT2 = '/home/isol/work/bc_resnet_re9ulus/data/train/hard_negative_speech_noisy_bg'
 HARD_NEGATIVE_ROOT3 = '/home/isol/work/bc_resnet_re9ulus/data/train/hard_negative_speech_noisy_speech'
@@ -63,15 +69,15 @@ VAD_SILENCE_ROOT = '/home/isol/work/bc_resnet_re9ulus/data/train/noise_vad_silen
 UNKNOWN_SAMPLE_PER_FOLDER = 500  # 폴더당 최대 샘플 수
 # 8000개 했을 때 보다 500개가 성능이 더 좋음
 # 아무래도 wakeword, non-wakeword 비율이 1:20까지가 한계선인듯
-VAL_RATIO = 0.1
+VAL_RATIO = 0.05
 SEED = 42
 
 wakeword_root_list = [WAKEWORD_ROOT1, WAKEWORD_ROOT2, WAKEWORD_ROOT3, WAKEWORD_ROOT4, WAKEWORD_ROOT5,
                       WAKEWORD_ROOT6, WAKEWORD_ROOT7, WAKEWORD_ROOT8, WAKEWORD_ROOT9, WAKEWORD_ROOT10,
                       WAKEWORD_ROOT11, WAKEWORD_ROOT12, WAKEWORD_ROOT13, WAKEWORD_ROOT14, WAKEWORD_ROOT15,
-                      WAKEWORD_ROOT16, WAKEWORD_ROOT17]
+                      WAKEWORD_ROOT16, WAKEWORD_ROOT17, WAKEWORD_ROOT18, WAKEWORD_ROOT19, WAKEWORD_ROOT20]
 aihub_root_list    = [AI_HUB_ROOT1, AI_HUB_ROOT2, AI_HUB_ROOT3, AI_HUB_ROOT4, AI_HUB_ROOT5, AI_HUB_ROOT6]
-unknown_root_list  = [NOISE_SPEECH_ROOT, NOISE_BOTH_ROOT, NOISE_MIC_ROOT, HARD_NEGATIVE_ROOT1,
+unknown_root_list  = [NOISE_SPEECH_ROOT, NOISE_BOTH_ROOT, NOISE_MIC_ROOT, NOISE_MOVING_ROOT, HARD_NEGATIVE_ROOT1,
                       HARD_NEGATIVE_ROOT2, HARD_NEGATIVE_ROOT3, HARD_NEGATIVE_ROOT4, HARD_NEGATIVE_ROOT5]
 silence_root_list  = [SILENCE_ROOT, VAD_SILENCE_ROOT]
 
